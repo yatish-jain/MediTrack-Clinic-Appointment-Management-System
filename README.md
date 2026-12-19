@@ -1,4 +1,4 @@
-MediTrack – Clinic & Appointment Management System
+#MediTrack – Clinic & Appointment Management System
 
 MediTrack is a modular, menu-driven console application written in core Java (no frameworks, no JUnit). It models patients, doctors, appointments and billing, and demonstrates object-oriented design, collections, exception handling, file I/O, serialization, concurrency basics, design patterns and Java 8+ streams.
 
